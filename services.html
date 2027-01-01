@@ -343,38 +343,37 @@ details p+p{margin-top:10px}
       <div class="addon" data-id="mailbox_5" data-kind="mail" data-name="Email — 5 Mailboxes (75 GB)" data-year="91.88"><span><b>5 mailboxes</b><span>75 GB total, in place of the 1 included</span></span><span class="p">$91.88/yr</span><button type="button">Add</button></div>
     </div>
     <p class="note" id="mail-note">Choose a website or web app first to add extra mailboxes.</p>
+
+    <div class="compare" id="compare">
+      <h2>First-year cost, side by side</h2>
+    <p class="sub">The build fee plus the plan’s first year, with the first month free, for every website and web app. After that you pay only the monthly plan.</p>
+    <div class="rows" id="rows"></div>
+    <p class="legend"><span>Build fee (once)</span><span>11 paid months (first month free)</span></p>
+    </div>
   </div>
 </section>
 
 </main>
 
 <style>
-.compare{padding:clamp(56px,7vw,96px) var(--pad);background:var(--black);color:var(--white)}
-.compare h2{font-size:clamp(40px,5vw,60px)}
-.compare .sub{color:#A8A8A8;margin:6px 0 28px;max-width:620px}
+.compare{margin-top:48px;background:var(--white);border:1px solid var(--line);padding:clamp(24px,4vw,40px)}
+.compare h2{font-size:clamp(30px,3.6vw,40px)}
+.compare .sub{color:var(--mid);margin:6px 0 24px;max-width:620px}
 .rows{display:grid;gap:10px}
-.row{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) minmax(0,160px);gap:16px;align-items:center}
+.row{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) minmax(0,150px);gap:16px;align-items:center}
 .row .n{font-weight:600}
-.row .n small{display:block;font-weight:400;font-size:13px;color:#A8A8A8}
-.track{height:34px;background:#1C1C1C;position:relative}
+.row .n small{display:block;font-weight:400;font-size:13px;color:var(--mid)}
+.track{height:30px;background:var(--gray);position:relative}
 .fill{height:100%;display:flex}
 .fill i{display:block;height:100%}
 .fill .b{background:var(--red)}
-.fill .m{background:#8A8A8A}
-.row .t{text-align:right;font-family:'Bebas Neue',sans-serif;font-size:30px;line-height:1}
-.legend{display:flex;gap:20px;font-size:13px;color:#A8A8A8;margin-top:18px;flex-wrap:wrap}
+.fill .m{background:var(--black)}
+.row .t{text-align:right;font-family:'Bebas Neue',sans-serif;font-size:28px;line-height:1}
+.legend{display:flex;gap:20px;font-size:13px;color:var(--mid);margin-top:18px;flex-wrap:wrap}
 .legend span::before{content:"";display:inline-block;width:12px;height:12px;margin-right:8px;vertical-align:-1px;background:var(--red)}
-.legend span+span::before{background:#8A8A8A}
-@media (max-width:640px){.row{grid-template-columns:minmax(0,1fr) auto}.track{grid-column:1/-1;grid-row:2;height:22px}}
+.legend span+span::before{background:var(--black)}
+@media (max-width:640px){.rows{gap:22px}.row{grid-template-columns:minmax(0,1fr) auto;row-gap:8px}.track{grid-column:1/-1;grid-row:2;height:22px}}
 </style>
-<section class="compare" id="compare" data-g="web">
-  <div class="wrap">
-    <h2>Web: first-year cost, side by side</h2>
-    <p class="sub">The build fee plus the plan’s first year, with the first month free, for every website and web app. After that you pay only the monthly plan.</p>
-    <div class="rows" id="rows"></div>
-    <p class="legend"><span>Build fee (once)</span><span>11 paid months (first month free)</span></p>
-  </div>
-</section>
 
 <div class="band" id="marketing" data-g="marketing">
   <div class="wrap">
@@ -547,7 +546,7 @@ footer .fn{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:2px
     </div>`).join('');
 
   // Filters, with #branding / #websites / #apps / #email links
-  const chips = [...document.querySelectorAll('.chip')], groups = [...document.querySelectorAll('.group, .compare, .band')];
+  const chips = [...document.querySelectorAll('.chip')], groups = [...document.querySelectorAll('.group, .band')];
   const filter = f => {
     chips.forEach(c => c.setAttribute('aria-pressed', c.dataset.f === f));
     groups.forEach(g => g.hidden = f !== 'all' && g.dataset.g !== f);
