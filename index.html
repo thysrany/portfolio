@@ -734,6 +734,9 @@
   .contact-value a { color: var(--white); text-decoration: none; border-bottom: 1px solid #444; transition: border-color 0.2s; }
   .contact-value a:hover { border-color: var(--red); }
   .contact-btns { display: flex; gap: 16px; flex-wrap: wrap; }
+  .all-prices { text-align: center; margin-top: 28px; }
+  .all-prices a { font-size: 15px; font-weight: 600; color: var(--black); text-decoration: none; border-bottom: 2px solid var(--red); padding-bottom: 3px; }
+  .all-prices a:hover { color: var(--red); }
   .contact-btn {
     display: flex; align-items: center; gap: 12px;
     padding: 18px 28px;
@@ -853,6 +856,7 @@
     <li><a href="#projects">Work</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#services">Services</a></li>
+    <li><a href="services.html">Pricing</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
   <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
@@ -863,6 +867,7 @@
   <a href="#projects">Work</a>
   <a href="#about">About</a>
   <a href="#services">Services</a>
+  <a href="services.html">Pricing</a>
   <a href="#contact">Contact</a>
 </div>
 
@@ -1111,6 +1116,8 @@
       </button>
     </div>
   </div>
+
+  <p class="all-prices"><a href="services.html">See all services and prices <span aria-hidden="true">→</span></a></p>
 
   <!-- STEPS MODE -->
   <div id="steps-screen" style="display:none">
@@ -2182,7 +2189,7 @@ async function cShowOffer(){chatOpts.innerHTML='';cShowTyping();await new Promis
 
 <footer>
   <span class="footer-name">Rany Thys</span>
-  <span class="footer-copy">rthys — the artist behind your brand · © 2026</span>
+  <span class="footer-copy">rthys — the artists behind your brand · © 2027</span>
 </footer>
 
 <script>

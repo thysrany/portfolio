@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services &amp; Pricing | Rany Thys</title>
+<meta name="claude:search" content="A services and pricing page for a branding and web studio. Visitors filter three products (branding kits, web, digital marketing), read full descriptions with real project examples, compare website plans, and add services to a live estimate they can send by email or WhatsApp. Black, white and red, with big condensed headings.">
+<meta name="description" content="Branding kits, websites, web apps and digital marketing from rthys.com. Clear prices: a fixed build fee, then a low monthly plan with your domain and email included.">
+<meta property="og:title" content="Services & Pricing | Rany Thys">
+<meta property="og:description" content="Branding kits from $75. Websites from $500 build + $29.95/mo, domain and email included.">
+<meta property="og:image" content="https://www.rthys.com/og-image.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;min-width:0}
+:root{--black:#0A0A0A;--white:#FFFFFF;--red:#E8001A;--gray:#F2F2F2;--line:#E2E2E2;--mid:#6B6B6B;--pad:clamp(16px,6vw,80px)}
+html{scroll-behavior:smooth;scroll-padding-top:140px}
+body{font:16px/1.55 'Inter',Arial,sans-serif;background:var(--white);color:var(--black);overflow-x:clip;color-scheme:light}
+h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:.5px}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:20px var(--pad);background:var(--black)}
+.nav-logo{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:2px;color:var(--white);text-decoration:none}
+.nav-links{display:flex;gap:32px;list-style:none}
+.nav-links a{font-size:13px;font-weight:500;color:var(--white);text-decoration:none;letter-spacing:.5px;transition:color .2s}
+.nav-links a:hover,.nav-links a[aria-current]{color:var(--red)}
+.nav-toggle{display:none;width:44px;height:44px;margin-right:-10px;background:none;border:none;position:relative}
+.nav-toggle span{position:absolute;left:11px;width:22px;height:2px;background:var(--white);transition:transform .25s,opacity .2s,top .25s}
+.nav-toggle span:nth-child(1){top:15px}.nav-toggle span:nth-child(2){top:21px}.nav-toggle span:nth-child(3){top:27px}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){top:21px;transform:rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){top:21px;transform:rotate(-45deg)}
+.nav-menu{position:fixed;top:64px;left:0;right:0;bottom:0;z-index:99;background:var(--black);padding:24px var(--pad);display:flex;flex-direction:column;border-top:1px solid #2A2A2A}
+.nav-menu[hidden]{display:none}
+.nav-menu a{font-family:'Bebas Neue',sans-serif;font-size:44px;line-height:1;color:var(--white);text-decoration:none;padding:16px 0;border-bottom:1px solid #2A2A2A}
+.nav-menu a:hover,.nav-menu a[aria-current]{color:var(--red)}
+body.menu-open{overflow:hidden}
+@media (max-width:800px){.nav-links{display:none}.nav-toggle{display:block}}
+</style>
+<nav id="nav">
+  <a href="index.html" class="nav-logo">RT</a>
+  <ul class="nav-links">
+    <li><a href="index.html#projects">Work</a></li>
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#services">Services</a></li>
+    <li><a href="services.html" aria-current="page">Pricing</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="nav-menu" id="nav-menu" hidden>
+  <a href="index.html#projects">Work</a>
+  <a href="index.html#about">About</a>
+  <a href="index.html#services">Services</a>
+  <a href="services.html" aria-current="page">Pricing</a>
+  <a href="index.html#contact">Contact</a>
+</div>
+
+<style>
+.hero{background:var(--black);color:var(--white);padding:clamp(112px,14vh,150px) var(--pad) clamp(48px,7vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:end}
+.hero h1{font-size:clamp(64px,10vw,140px);line-height:.9}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero .lede{font-size:clamp(17px,1.6vw,20px);line-height:1.5;color:#CFCFCF;max-width:520px;margin-top:22px}
+.prods{display:grid;gap:10px}
+.prod{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:18px;align-items:center;padding:20px 22px;border:1px solid #2A2A2A;text-decoration:none;color:var(--white);transition:border-color .2s,background .2s}
+.prod:hover{border-color:var(--red);background:#141414}
+.prod .num{font-family:'Bebas Neue',sans-serif;font-size:56px;line-height:.8;color:var(--red)}
+.prod b{display:block;color:var(--white);font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:32px;line-height:1;letter-spacing:.5px}
+.prod span{font-size:14px;color:#A8A8A8}
+.prod .st{text-align:right;font-size:12px;color:#A8A8A8}
+.prod .st strong{display:block;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:28px;line-height:1;color:var(--white)}
+@media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.prod{grid-template-columns:36px minmax(0,1fr);gap:12px;padding:16px}.prod .num{font-size:40px}.prod .st{grid-column:2;text-align:left}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Services<br>&amp; <em>Pricing</em></h1>
+      <p class="lede">Three ways we help your business: a brand people remember, a website that works for you, and marketing that keeps you visible. Clear prices, no surprises.</p>
+    </div>
+    <div class="prods">
+      <a class="prod" href="#branding"><span class="num">1</span><span><b>Branding kits</b><span>Logo, email and domain</span></span><span class="st">From<strong>$75</strong></span></a>
+      <a class="prod" href="#web"><span class="num">2</span><span><b>Web</b><span>Websites and web apps</span></span><span class="st">From<strong>$500 + $29.95/mo</strong></span></a>
+      <a class="prod" href="#marketing"><span class="num">3</span><span><b>Digital marketing</b><span>Launch Kit and monthly plans</span></span><span class="st">From<strong>$97/mo</strong></span></a>
+    </div>
+  </div>
+</header>
+
+<style>
+.bar{position:sticky;top:64px;z-index:50;background:var(--white);border-bottom:1px solid var(--line);padding:0 var(--pad)}
+.bar .wrap{display:flex;gap:8px;padding:12px 0;overflow-x:auto;scrollbar-width:none}
+.bar .wrap::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:44px;padding:0 18px;border:1px solid var(--black);background:var(--white);font-size:14px;font-weight:500;transition:background .2s,color .2s}
+.chip:hover{background:var(--gray)}
+.chip[aria-pressed="true"]{background:var(--black);color:var(--white)}
+</style>
+<div class="bar">
+  <div class="wrap" role="group" aria-label="Filter services">
+    <button class="chip" data-f="all" aria-pressed="true">All services</button>
+    <button class="chip" data-f="branding" aria-pressed="false">Branding kits</button>
+    <button class="chip" data-f="web" aria-pressed="false">Web</button>
+    <button class="chip" data-f="marketing" aria-pressed="false">Digital marketing</button>
+  </div>
+</div>
+
+<style>
+.group{padding:clamp(56px,7vw,96px) var(--pad)}
+.group:nth-of-type(even){background:var(--gray)}
+.group[hidden],.compare[hidden]{display:none}
+#marketing{background:var(--white)}
+.ghead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.ghead h2{font-size:clamp(40px,5vw,60px)}
+.ghead p{color:var(--mid);max-width:560px;margin-top:6px}
+.ghead .from{font-size:14px;color:var(--mid);text-align:right}
+.ghead .from b{display:block;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:34px;line-height:1;color:var(--black)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:980px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.cards,.cards.two{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--white);border:1px solid var(--line);display:flex;flex-direction:column;padding:28px 26px 24px;position:relative;transition:border-color .2s,box-shadow .2s}
+.group:nth-of-type(odd) .card{background:var(--gray);border-color:var(--gray)}
+.card.sel{border-color:var(--red);box-shadow:0 0 0 1px var(--red)}
+.card .tag{position:absolute;top:0;right:0;background:var(--red);color:var(--white);font-size:12px;font-weight:600;padding:5px 10px}
+.card h3{font-size:32px}
+.card .pitch{color:#3A3A3A;margin-top:6px;min-height:3.1em}
+.price{margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.price .main{font-family:'Bebas Neue',sans-serif;font-size:52px;line-height:1}
+.price .main small{font-family:'Inter',sans-serif;font-size:15px;font-weight:500;color:var(--mid);margin-left:6px}
+.price .then{font-size:14px;color:var(--mid);margin-top:4px}
+.price .then b{color:var(--black);font-weight:600}
+.meta{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mid);margin-top:14px}
+.meta span::before{content:"";display:inline-block;width:6px;height:6px;background:var(--red);margin-right:7px;vertical-align:middle}
+.inc{list-style:none;margin-top:18px;display:grid;gap:8px;font-size:15px}
+.inc li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:8px}
+.inc li::before{content:"";width:10px;height:6px;border-left:2px solid var(--red);border-bottom:2px solid var(--red);transform:rotate(-45deg);margin-top:6px}
+details{margin-top:18px;border-top:1px solid var(--line)}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:44px;font-size:14px;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;font-weight:400;color:var(--red)}
+details[open] summary::after{content:"−"}
+details p{font-size:15px;color:#3A3A3A;padding-bottom:6px}
+details p+p{margin-top:10px}
+.ex{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.ex a{display:block;width:calc(50% - 4px);text-decoration:none;font-size:12px;font-weight:500;color:var(--mid)}
+.ex img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;margin-bottom:4px;background:var(--line)}
+.add{margin-top:auto;padding-top:20px}
+.add button{width:100%;min-height:48px;border:1px solid var(--black);background:var(--white);font-size:14px;font-weight:600;transition:background .2s,color .2s,border-color .2s}
+.add button:hover{background:var(--black);color:var(--white)}
+.card.sel .add button{background:var(--red);border-color:var(--red);color:var(--white)}
+.note{font-size:14px;color:var(--mid);margin-top:24px}
+.subh{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:8px 0 18px}
+.subh h3{font-size:34px}
+.subh p{font-size:15px;color:var(--mid)}
+.subh+.cards{margin-bottom:48px}
+.addons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:8px}
+.addon{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:16px;align-items:center;background:var(--white);border:1px solid var(--line);padding:14px 18px}
+.addon.sel{border-color:var(--red);box-shadow:0 0 0 1px var(--red)}
+.addon b{display:block}
+.addon span{font-size:13px;color:var(--mid)}
+.addon .p{font-family:'Bebas Neue',sans-serif;font-size:28px;line-height:1}
+.addon button{min-height:44px;padding:0 14px;border:1px solid var(--black);background:var(--white);font-size:13px;font-weight:600}
+.addon.sel button{background:var(--red);border-color:var(--red);color:var(--white)}
+@media (max-width:760px){.addons{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<main>
+<section class="group" id="branding" data-g="branding">
+  <div class="wrap">
+    <div class="ghead">
+      <div>
+        <h2>Branding kits</h2>
+        <p>A logo people remember, social media designs ready to post, and professional email on your own domain. One price for the design, then a small yearly renewal for the domain and email.</p>
+      </div>
+      <p class="from">Starting at<b>$75</b></p>
+    </div>
+    <div class="cards">
+      <article class="card" data-id="brand_starter" data-kind="brand" data-name="Branding Kit — Starter" data-once="75" data-year="34.88">
+        <h3>Starter</h3>
+        <p class="pitch">A clean wordmark logo to get your business looking professional fast.</p>
+        <div class="price"><p class="main">$75<small>one time</small></p><p class="then">Then <b>$34.88/yr</b> for domain &amp; email</p></div>
+        <p class="meta"><span>1–2 weeks</span></p>
+        <ul class="inc"><li>Wordmark logo</li><li>Social media designs</li><li>Your own domain name</li><li>1 professional mailbox (5 GB)</li></ul>
+        <details><summary>Full description</summary>
+          <p>Your business name set in a typeface chosen to fit your field and your audience, delivered in the formats you need for print, your website and social media.</p>
+          <p>You also get social media designs that match the logo, your own domain name and a professional mailbox, so you write to clients from name@yourbusiness.com instead of a free email address.</p>
+        </details>
+        <div class="add"><button type="button">Add to estimate</button></div>
+      </article>
+      <article class="card" data-id="brand_standard" data-kind="brand" data-name="Branding Kit — Standard" data-once="150" data-year="61.88">
+        <h3>Standard</h3>
+        <p class="pitch">An icon plus wordmark, so your brand works as well on an app icon as on a sign.</p>
+        <div class="price"><p class="main">$150<small>one time</small></p><p class="then">Then <b>$61.88/yr</b> for domain &amp; email</p></div>
+        <p class="meta"><span>2–3 weeks</span></p>
+        <ul class="inc"><li>Icon + wordmark logo</li><li>Social media designs</li><li>Your own domain name</li><li>3 professional mailboxes (30 GB)</li></ul>
+        <details><summary>Full description</summary>
+          <p>A symbol designed for your business plus the wordmark, with versions that work together or on their own: a profile picture, a favicon, a storefront or a business card.</p>
+          <p>Includes matching social media designs, your domain name and three professional mailboxes with 30 GB of storage, so a small team can each have their own address.</p>
+        </details>
+        <div class="add"><button type="button">Add to estimate</button></div>
+      </article>
+      <article class="card" data-id="brand_full" data-kind="brand" data-name="Branding Kit — Full" data-once="300" data-year="91.88">
+        <h3>Full Kit</h3>
+        <p class="pitch">A custom illustrated logo for a brand that stands out from everyone else.</p>
+        <div class="price"><p class="main">$300<small>one time</small></p><p class="then">Then <b>$91.88/yr</b> for domain &amp; email</p></div>
+        <p class="meta"><span>3–4 weeks</span></p>
+        <ul class="inc"><li>Custom illustrated logo</li><li>Social media designs</li><li>Your own domain name</li><li>5 professional mailboxes (75 GB)</li></ul>
+        <details><summary>Full description</summary>
+          <p>A logo drawn by hand for your business, not assembled from stock shapes. It is the most distinctive option, made for brands that want a mark nobody else has.</p>
+          <p>Includes matching social media designs, your domain name and five professional mailboxes with 75 GB of storage.</p>
+        </details>
+        <div class="add"><button type="button">Add to estimate</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="group" id="web" data-g="web">
+  <div class="wrap">
+    <div class="ghead">
+      <div>
+        <h2>Web</h2>
+        <p>Websites and web apps designed and built from scratch, never from a template. Every plan includes your domain, one professional mailbox and ongoing care after launch.</p>
+      </div>
+      <p class="from">Starting at<b>$500 + $29.95/mo</b></p>
+    </div>
+    <div class="subh"><h3>Websites</h3><p>To present your business, sell online or serve your members.</p></div>
+    <div class="cards">
+      <article class="card" data-id="web_brochure" data-kind="web" data-name="Brochure Site" data-once="500" data-mo="29.95">
+        <h3>Brochure site</h3>
+        <p class="pitch">1–3 pages that present your business and make it easy to reach you.</p>
+        <div class="price"><p class="main">$500<small>build</small></p><p class="then">Then <b>$29.95/mo</b></p></div>
+        <p class="meta"><span>1–2 weeks to launch</span><span>Monthly maintenance</span></p>
+        <ul class="inc"><li>1–3 custom-designed pages</li><li>Works on phones, tablets and computers</li><li>Your domain name</li><li>1 professional mailbox (5 GB)</li><li>Monthly maintenance</li></ul>
+        <details><summary>Full description</summary>
+          <p>The right start for a business, consultant or nonprofit that needs to be found online and look credible when people check. It tells visitors who you are, what you offer and how to contact you.</p>
+          <p>The monthly plan keeps the site online and maintained, and covers your domain and mailbox, so there is nothing else to pay for or renew.</p>
+          <div class="ex">
+            <a href="index.html#projects"><img src="Taino%20Shield.jpg" alt="" loading="lazy">Cybersecurity Company</a>
+            <a href="index.html#projects"><img src="Mushin%20Dojo.jpg" alt="" loading="lazy">Martial Arts School</a>
+          </div>
+        </details>
+        <div class="add"><button type="button">Add to estimate</button></div>
+      </article>
+      <article class="card" data-id="web_ecommerce" data-kind="web" data-name="E-Commerce / Booking Site" data-once="800" data-mo="49.95">
+        <h3>E-commerce &amp; booking</h3>
+        <p class="pitch">Sell products, courses or books online, or let clients book you directly.</p>
+        <div class="price"><p class="main">$800<small>build</small></p><p class="then">Then <b>$49.95/mo</b></p></div>
+        <p class="meta"><span>3–5 weeks to launch</span><span>Priority support</span></p>
+        <ul class="inc"><li>Online store or booking system</li><li>Works on phones, tablets and computers</li><li>Your domain name</li><li>1 professional mailbox (5 GB)</li><li>Priority support</li></ul>
+        <details><summary>Full description</summary>
+          <p>For businesses that want the website to bring in money or appointments, not just information: an online shop, digital courses and ebooks, or a booking system for services, rooms or classes.</p>
+          <p>Priority support means your requests move to the front of the line, because a store or booking page that stops working costs you sales.</p>
+          <div class="ex">
+            <a href="index.html#projects"><img src="LPF%20Conseils.jpg" alt="" loading="lazy">Ebook &amp; Course Sites</a>
+            <a href="index.html#projects"><img src="Lakou%20Breda.jpg" alt="" loading="lazy">Eco-Resort</a>
+          </div>
+        </details>
+        <div class="add"><button type="button">Add to estimate</button></div>
+      </article>
+      <article class="card" data-id="web_membership" data-kind="web" data-name="Membership Site" data-once="1500" data-mo="97">
+        <h3>Membership site</h3>
+        <p class="pitch">Members-only content or a community, with sign-up and member accounts.</p>
+        <div class="price"><p class="main">$1,500<small>build</small></p><p class="then">Then <b>$97/mo</b></p></div>
+        <p class="meta"><span>4–6 weeks to launch</span><span>Dedicated support</span></p>
+        <ul class="inc"><li>Members-only content or community</li><li>Member sign-up and accounts</li><li>Your domain name</li><li>1 professional mailbox (5 GB)</li><li>Dedicated support</li></ul>
+        <details><summary>Full description</summary>
+          <p>Built for associations, educators and communities that need a private space for their members: resources, courses, directories or updates that only signed-in members can see.</p>
+          <p>Dedicated support means a direct line to the team for changes and questions as your membership grows.</p>
+          <div class="ex">
+            <a href="index.html#projects"><img src="Haitinet.jpg" alt="" loading="lazy">Linguists Association</a>
+            <a href="index.html#projects"><img src="Bilolo%20Kongo.jpg" alt="" loading="lazy">Cultural Education Platform</a>
+          </div>
+        </details>
+        <div class="add"><button type="button">Add to estimate</button></div>
+      </article>
+    </div>
+    <div class="subh"><h3>Web apps</h3><p>Custom tools and platforms for the way your organization works: scheduling, cost control, member management, dashboards.</p></div>
+    <div class="cards">
+      <article class="card" data-id="web_webapp_simple" data-kind="web" data-name="Web App — Simple" data-once="3000" data-mo="97">
+        <h3>Web app — Simple</h3>
+        <p class="pitch">A custom tool with basic logic and workflows that replaces spreadsheets and paperwork.</p>
+        <div class="price"><p class="main">$3,000<small>build</small></p><p class="then">Then <b>$97/mo</b></p></div>
+        <p class="meta"><span>5–8 weeks to launch</span><span>Dedicated support</span></p>
+        <ul class="inc"><li>Custom tool built around your process</li><li>Basic logic and workflows</li><li>Your domain name</li><li>1 professional mailbox (5 GB)</li><li>Dedicated support</li></ul>
+        <details><summary>Full description</summary>
+          <p>For a team that runs an important task by hand, in spreadsheets, paper forms or long email threads. A simple web app puts that task in one place that everyone can use from any device.</p>
+        </details>
+        <div class="add"><button type="button">Add to estimate</button></div>
+      </article>
+      <article class="card" data-id="web_webapp_adv" data-kind="web" data-name="Web App — Advanced" data-once="5000" data-mo="197">
+        <h3>Web app — Advanced</h3>
+        <p class="pitch">Complex flows, integrations and dashboards for a platform with several kinds of users.</p>
+        <div class="price"><p class="main">$5,000<small>build</small></p><p class="then">Then <b>$197/mo</b></p></div>
+        <p class="meta"><span>8–12 weeks to launch</span><span>Dedicated support</span></p>
+        <ul class="inc"><li>Complex flows and advanced logic</li><li>Integrations with other services</li><li>Dashboards and reports</li><li>Your domain and 1 mailbox</li><li>Dedicated support</li></ul>
+        <details><summary>Full description</summary>
+          <p>For a platform with several kinds of users, each seeing and doing different things, connected to the other services you already use, with dashboards that show what is happening at a glance.</p>
+        </details>
+        <div class="add"><button type="button">Add to estimate</button></div>
+      </article>
+      <article class="card" data-id="web_webapp_complex" data-kind="web" data-name="Web App — Complex" data-once="8000" data-mo="297">
+        <h3>Web app — Complex</h3>
+        <p class="pitch">An enterprise-grade platform with custom architecture, built to grow with you.</p>
+        <div class="price"><p class="main">$8,000<small>build</small></p><p class="then">Then <b>$297/mo</b></p></div>
+        <p class="meta"><span>12–20 weeks to launch</span><span>Dedicated support</span></p>
+        <ul class="inc"><li>Custom architecture</li><li>Enterprise-grade platform</li><li>Your domain name</li><li>1 professional mailbox (5 GB)</li><li>Dedicated support</li></ul>
+        <details><summary>Full description</summary>
+          <p>For organizations whose platform is the core of the business, planned from the ground up for their data, their users and their growth.</p>
+        </details>
+        <div class="add"><button type="button">Add to estimate</button></div>
+      </article>
+    </div>
+    <div class="subh"><h3>Extra mailboxes</h3><p>Optional, added to any website or web app plan and billed once a year.</p></div>
+    <div class="addons">
+      <div class="addon" data-id="mailbox_3" data-kind="mail" data-name="Email — 3 Mailboxes (30 GB)" data-year="61.88"><span><b>3 mailboxes</b><span>30 GB total, in place of the 1 included</span></span><span class="p">$61.88/yr</span><button type="button">Add</button></div>
+      <div class="addon" data-id="mailbox_5" data-kind="mail" data-name="Email — 5 Mailboxes (75 GB)" data-year="91.88"><span><b>5 mailboxes</b><span>75 GB total, in place of the 1 included</span></span><span class="p">$91.88/yr</span><button type="button">Add</button></div>
+    </div>
+    <p class="note" id="mail-note">Choose a website or web app first to add extra mailboxes.</p>
+  </div>
+</section>
+
+</main>
+
+<style>
+.compare{padding:clamp(56px,7vw,96px) var(--pad);background:var(--black);color:var(--white)}
+.compare h2{font-size:clamp(40px,5vw,60px)}
+.compare .sub{color:#A8A8A8;margin:6px 0 28px;max-width:620px}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) minmax(0,160px);gap:16px;align-items:center}
+.row .n{font-weight:600}
+.row .n small{display:block;font-weight:400;font-size:13px;color:#A8A8A8}
+.track{height:34px;background:#1C1C1C;position:relative}
+.fill{height:100%;display:flex}
+.fill i{display:block;height:100%}
+.fill .b{background:var(--red)}
+.fill .m{background:#8A8A8A}
+.row .t{text-align:right;font-family:'Bebas Neue',sans-serif;font-size:30px;line-height:1}
+.legend{display:flex;gap:20px;font-size:13px;color:#A8A8A8;margin-top:18px;flex-wrap:wrap}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;margin-right:8px;vertical-align:-1px;background:var(--red)}
+.legend span+span::before{background:#8A8A8A}
+@media (max-width:640px){.row{grid-template-columns:minmax(0,1fr) auto}.track{grid-column:1/-1;grid-row:2;height:22px}}
+</style>
+<section class="compare" id="compare" data-g="web">
+  <div class="wrap">
+    <h2>Web: first-year cost, side by side</h2>
+    <p class="sub">The build fee plus the plan’s first year, with the first month free, for every website and web app. After that you pay only the monthly plan.</p>
+    <div class="rows" id="rows"></div>
+    <p class="legend"><span>Build fee (once)</span><span>11 paid months (first month free)</span></p>
+  </div>
+</section>
+
+<section class="group" id="marketing" data-g="marketing">
+  <div class="wrap">
+    <div class="ghead">
+      <div>
+        <h2>Digital marketing</h2>
+        <p>Start with the Launch Kit, then keep your business in front of people with a monthly plan.</p>
+      </div>
+      <p class="from">Starting at<b>$97/mo</b></p>
+    </div>
+    <div class="cards">
+      <article class="card" data-id="mkt_launch" data-kind="kit" data-name="Digital Marketing — Launch Kit" data-once="500">
+        <h3>Launch Kit</h3>
+        <p class="pitch">Everything you need to start showing up online, including a video avatar of you.</p>
+        <div class="price"><p class="main">$500<small>one time</small></p><p class="then">Pairs with a monthly plan</p></div>
+        <ul class="inc"><li>Your own video avatar</li><li>Training to use it</li></ul>
+        <details><summary>Full description</summary>
+          <p>We create a video avatar of you that speaks for your business, so you can publish videos without filming every time. We then train you to use it on your own.</p>
+        </details>
+        <div class="add"><button type="button">Add to estimate</button></div>
+      </article>
+      <article class="card" data-id="mkt_visible" data-kind="plan" data-name="Digital Marketing — Stay Visible" data-mo="97">
+        <h3>Stay Visible</h3>
+        <p class="pitch">A steady presence online, month after month, so customers don’t forget you.</p>
+        <div class="price"><p class="main">$97<small>per month</small></p><p class="then">Cancel anytime</p></div>
+        <div class="add"><button type="button">Add to estimate</button></div>
+      </article>
+      <article class="card" data-id="mkt_grow" data-kind="plan" data-name="Digital Marketing — Grow" data-mo="197">
+        <h3>Grow</h3>
+        <p class="pitch">More reach and more activity, for businesses ready to win new customers.</p>
+        <div class="price"><p class="main">$197<small>per month</small></p><p class="then">Cancel anytime</p></div>
+        <div class="add"><button type="button">Add to estimate</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.how{padding:clamp(56px,7vw,96px) var(--pad)}
+.how h2{font-size:clamp(40px,5vw,60px);margin-bottom:28px}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
+.steps li{border-top:3px solid var(--black);padding-top:16px;counter-increment:s}
+.steps li::before{content:counter(s);font-family:'Bebas Neue',sans-serif;font-size:48px;line-height:1;color:var(--red);display:block}
+.steps b{display:block;font-size:17px;margin:6px 0 4px}
+.steps p{font-size:15px;color:#3A3A3A}
+@media (max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+.terms{padding:0 var(--pad) clamp(56px,7vw,96px)}
+.terms .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px;border-top:1px solid var(--line);padding-top:clamp(40px,5vw,64px)}
+.terms h2{font-size:clamp(36px,4vw,48px)}
+.tlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 32px;list-style:none}
+.tlist b{display:block;margin-bottom:4px}
+.tlist p{font-size:15px;color:#3A3A3A}
+@media (max-width:860px){.terms .wrap,.tlist{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="how" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><b>Free 30-minute call</b><p>We talk about your business, your goals and what you need. No commitment, no pressure.</p></li>
+      <li><b>Clear plan and price</b><p>You get a written proposal with a fixed build fee and the monthly plan, before any work starts.</p></li>
+      <li><b>Brand and site built</b><p>We design and build, you review. Each deliverable includes two rounds of revisions.</p></li>
+      <li><b>Live and supported</b><p>You launch, and your plan keeps everything online, maintained and supported.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="terms" id="terms">
+  <div class="wrap">
+    <h2>Payment terms, in plain words</h2>
+    <ul class="tlist">
+      <li><b>Half to start, half at launch</b><p>Pay half of the build fee to start the work, and the other half when your site goes live.</p></li>
+      <li><b>First month free</b><p>Your monthly plan starts on launch day, and the first month is on us.</p></li>
+      <li><b>Cancel anytime</b><p>Monthly plans can be cancelled at any time with no penalty. Service continues to the end of the billing period.</p></li>
+      <li><b>Domain and email renew yearly</b><p>For branding kits and extra mailboxes, the renewal is billed once a year from your launch date.</p></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.cta{background:var(--red);color:var(--white);padding:clamp(56px,7vw,96px) var(--pad)}
+.cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
+.cta h2{font-size:clamp(48px,7vw,96px);line-height:.92}
+.cta p{font-size:17px;max-width:460px;margin-top:10px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--white);color:var(--white);background:transparent;transition:background .2s,color .2s}
+.btn:hover{background:var(--white);color:var(--red)}
+.btn.solid{background:var(--black);border-color:var(--black)}
+.btn.solid:hover{background:var(--white);color:var(--black);border-color:var(--white)}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:28px var(--pad) 220px;background:var(--black);color:#888;font-size:13px}
+footer .fn{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:2px;color:var(--white)}
+</style>
+<section class="cta">
+  <div class="wrap">
+    <div>
+      <h2>Not sure which<br>one fits?</h2>
+      <p>Book a free 30-minute call and we’ll recommend the right plan. We reply within 72 hours, in English, French, Spanish or Haitian Creole.</p>
+    </div>
+    <div class="btns">
+      <a class="btn solid" href="index.html#services">Get an instant quote</a>
+      <a class="btn" href="mailto:thysrany@gmail.com?subject=Free%2030-minute%20call"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>Send an Email</a>
+      <a class="btn" href="https://wa.me/17818088716" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Chat on WhatsApp</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <span class="fn">Rany Thys</span>
+  <span>rthys — the artists behind your brand · © 2027</span>
+</footer>
+
+<style>
+.est{position:fixed;left:0;right:0;bottom:0;z-index:90;background:var(--black);color:var(--white);border-top:3px solid var(--red);transform:translateY(110%);transition:transform .3s}
+.est.on{transform:none}
+.est .wrap{display:flex;align-items:center;gap:24px;padding:14px var(--pad);flex-wrap:wrap}
+.est .items{flex:1 1 260px;font-size:13px;color:#BDBDBD}
+.est .items b{display:block;font-size:14px;color:var(--white);margin-bottom:2px}
+.sums{display:flex;gap:24px}
+.sums div{font-size:12px;color:#A8A8A8}
+.sums strong{display:block;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:28px;line-height:1;color:var(--white)}
+.est .acts{display:flex;gap:8px}
+.est .acts a,.est .acts button{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;font-size:13px;font-weight:600;text-decoration:none;border:1px solid #444;background:transparent;color:var(--white)}
+.est .acts a.go{background:var(--red);border-color:var(--red)}
+@media (max-width:640px){.est .wrap{gap:12px}.sums{gap:16px;width:100%}.est .acts{width:100%}.est .acts a{flex:1;justify-content:center}}
+</style>
+<aside class="est" id="est" aria-live="polite" aria-label="Your estimate">
+  <div class="wrap">
+    <p class="items"><b>Your estimate</b><span id="est-list"></span></p>
+    <div class="sums">
+      <div><strong id="s-once">$0</strong>One-time</div>
+      <div><strong id="s-mo">$0</strong>Then monthly</div>
+      <div><strong id="s-yr">$0</strong>Yearly renewal</div>
+    </div>
+    <div class="acts">
+      <a class="go" id="send-mail" href="#">Email me this</a>
+      <a id="send-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <button type="button" id="clear">Clear</button>
+    </div>
+  </div>
+</aside>
+
+<script>
+{
+  // Mobile menu
+  const btn = document.getElementById('nav-toggle'), menu = document.getElementById('nav-menu');
+  btn.addEventListener('click', () => {
+    const open = menu.hidden;
+    menu.hidden = !open;
+    btn.setAttribute('aria-expanded', open);
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    document.body.classList.toggle('menu-open', open);
+  });
+  menu.addEventListener('click', e => { if (e.target.tagName === 'A') btn.click(); });
+
+  const money = n => '$' + n.toLocaleString('en-US', {minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2});
+
+  // Comparison bars, drawn from the same cards
+  const webs = [...document.querySelectorAll('.card[data-kind="web"]')].map(c => ({
+    n: c.querySelector('h3').textContent, g: c.closest('.group').querySelector('h2').textContent,
+    b: +c.dataset.once, m: +c.dataset.mo * 11
+  }));
+  const max = Math.max(...webs.map(w => w.b + w.m));
+  document.getElementById('rows').innerHTML = webs.map(w => `
+    <div class="row">
+      <p class="n">${w.n}<small>${w.g === 'Web apps' ? 'Web app' : 'Website'} · ${money(w.b)} + ${money(w.m / 11)}/mo</small></p>
+      <div class="track" aria-hidden="true"><div class="fill" style="width:${((w.b + w.m) / max * 100).toFixed(1)}%"><i class="b" style="width:${(w.b / (w.b + w.m) * 100).toFixed(1)}%"></i><i class="m" style="flex:1"></i></div></div>
+      <p class="t">${money(+(w.b + w.m).toFixed(2))}</p>
+    </div>`).join('');
+
+  // Filters, with #branding / #websites / #apps / #email links
+  const chips = [...document.querySelectorAll('.chip')], groups = [...document.querySelectorAll('.group, .compare')];
+  const filter = f => {
+    chips.forEach(c => c.setAttribute('aria-pressed', c.dataset.f === f));
+    groups.forEach(g => g.hidden = f !== 'all' && g.dataset.g !== f);
+  };
+  chips.forEach(c => c.addEventListener('click', () => {
+    filter(c.dataset.f);
+    history.replaceState(null, '', c.dataset.f === 'all' ? location.pathname : '#' + c.dataset.f);
+    document.querySelector('.bar').scrollIntoView({block: 'start'});
+  }));
+  const fromHash = () => { const h = location.hash.slice(1); if (groups.some(g => g.dataset.g === h)) filter(h); };
+  addEventListener('hashchange', fromHash); fromHash();
+
+  // Estimate: one of each kind; extra mailboxes only with a website or web app
+  const cards = [...document.querySelectorAll('[data-id]')];
+  const blank = () => ({brand: null, web: null, mail: null, kit: null, plan: null});
+  let pick = blank();
+  try { const s = JSON.parse(localStorage.getItem('rt-estimate2') || 'null'); if (s) pick = Object.assign(pick, s); } catch (e) {}
+  const byId = id => cards.find(c => c.dataset.id === id);
+  const est = document.getElementById('est'), note = document.getElementById('mail-note');
+  const btnOf = c => c.querySelector('.add button, .addon > button');
+
+  const render = () => {
+    if (!pick.web) pick.mail = null;
+    Object.keys(pick).forEach(k => { if (pick[k] && !byId(pick[k])) pick[k] = null; });
+    try { localStorage.setItem('rt-estimate2', JSON.stringify(pick)); } catch (e) {}
+    cards.forEach(c => {
+      const on = pick[c.dataset.kind] === c.dataset.id;
+      c.classList.toggle('sel', on);
+      btnOf(c).textContent = on ? (c.classList.contains('addon') ? 'Remove' : 'Added ✓  Remove') : (c.classList.contains('addon') ? 'Add' : 'Add to estimate');
+    });
+    const chosen = Object.values(pick).filter(Boolean).map(byId);
+    let once = 0, mo = 0, yr = 0;
+    chosen.forEach(c => { once += +(c.dataset.once || 0); mo += +(c.dataset.mo || 0); yr += +(c.dataset.year || 0); });
+    document.getElementById('s-once').textContent = money(once);
+    document.getElementById('s-mo').textContent = money(+mo.toFixed(2));
+    document.getElementById('s-yr').textContent = money(+yr.toFixed(2));
+    document.getElementById('est-list').textContent = chosen.map(c => c.dataset.name).join(' + ');
+    est.classList.toggle('on', chosen.length > 0);
+    note.hidden = !!pick.web;
+    const lines = chosen.map(c => {
+      const p = [c.dataset.once && money(+c.dataset.once) + (c.dataset.kind === 'web' ? ' build' : ''), c.dataset.mo && money(+c.dataset.mo) + '/mo', c.dataset.year && money(+c.dataset.year) + '/yr'].filter(Boolean).join(' + ');
+      return '- ' + c.dataset.name + ': ' + p;
+    });
+    const body = 'Hi,\n\nI found these services on the rthys.com pricing page and would like to talk about them:\n\n' + lines.join('\n') +
+      '\n\nOne-time: ' + money(once) + '\nThen monthly: ' + money(+mo.toFixed(2)) + '\nYearly renewal: ' + money(+yr.toFixed(2)) + '\n\nThank you!';
+    document.getElementById('send-mail').href = 'mailto:thysrany@gmail.com?subject=' + encodeURIComponent('Quote request from rthys.com') + '&body=' + encodeURIComponent(body);
+    document.getElementById('send-wa').href = 'https://wa.me/17818088716?text=' + encodeURIComponent(body);
+  };
+
+  cards.forEach(c => btnOf(c).addEventListener('click', () => {
+    const k = c.dataset.kind;
+    if (k === 'mail' && !pick.web) { note.hidden = false; note.style.color = 'var(--red)'; return; }
+    pick[k] = pick[k] === c.dataset.id ? null : c.dataset.id;
+    render();
+  }));
+  document.getElementById('clear').addEventListener('click', () => { pick = blank(); render(); });
+  render();
+}
+</script>
+</body>
+</html>
